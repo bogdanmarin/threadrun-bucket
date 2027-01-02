@@ -1,10 +1,10 @@
 {
-    "version": "3.17.0",
+    "version": "3.17.1",
     "description": "Runs coding agents in sandboxes on your computer or your own server",
     "homepage": "https://threadrun.dev/",
     "license": "Apache-2.0",
     "url": "https://threadrun.dev/downloads/Threadrun-windows-x64.zip",
-    "hash": "112114732811c285d67032e26a055c6c91a437796aa1f90f64f9ccf8f37c5908",
+    "hash": "c9cdab084328ac78d538dfe5f3dc10db31a606edc54c6dbe99414975074512d8",
     "bin": ["threadrun.exe", "threadrun-harness.exe"],
     "shortcuts": [["threadrun.exe", "Threadrun"]],
     "checkver": {
